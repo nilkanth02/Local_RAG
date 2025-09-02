@@ -22,7 +22,7 @@ A local AI-powered question-answering system that analyzes restaurant reviews us
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/nilkanth02/Local_RAG.git
 cd Local_LLM_AI_Agent
 ```
 
@@ -88,10 +88,3 @@ Local_LLM_AI_Agent/
 - `langchain-community` - Community extensions
 - `pandas` - Data manipulation
 
-## License
-
-[Add your license here]
-
-## Contributing
-
-[Add contribution guidelines here]
